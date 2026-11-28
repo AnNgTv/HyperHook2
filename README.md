@@ -14,3 +14,7 @@ The source code of HyperHook - A fork to connect PreventHopper with Discord
 - If you wish to use this plugin yourself, I'd suggest compiling the plugin on your own
 - All needed libraries (JARs) are contained in the libs folder (except for PreventHopper)
 - No releases will be posted to this repository.
+
+## Community & Support
+
+Need help, report a bug, or discuss this project? Join the [AnNgTv Community on Discord](https://discord.gg/5KvDH4UJcZ).
